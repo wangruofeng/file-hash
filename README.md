@@ -24,6 +24,6 @@
 
 已通过 GitHub Pages 部署，可直接访问：
 
-🔗 **https://blog.wangruofeng007.com/file-hash/**
+🔗 **https://wangruofeng.github.io/file-hash/**
 
 源码仓库：https://github.com/wangruofeng/file-hash
